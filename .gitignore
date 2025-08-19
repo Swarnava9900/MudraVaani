@@ -1,0 +1,37 @@
+# --- Python ignores ---
+__pycache__/
+*.pyc
+
+# Ignore Jupyter notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Ignore dataset/keypoint numpy arrays
+*.npy
+
+# Ignore entire Applications and Logs folders
+Applications/
+Logs/
+
+# Ignore Mediapipe dataset
+Data/Mediapipe_Keypoints_Data/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Node/Frontend ignores ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDE/OS junk
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
